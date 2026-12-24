@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Whether pocket mode also needs the light sensor to read dark. Off: its reading
+         can be old or late when the screen turns on. -->
+    <bool name="config_pocketUseLightSensor">false</bool>
+</resources>
