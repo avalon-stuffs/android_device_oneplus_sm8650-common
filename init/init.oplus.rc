@@ -5,6 +5,9 @@
 
 import /odm/etc/init/hw/init.oplus.display.rc
 
+on init
+    setprop vendor.powerhal.config powerhint_${ro.boot.product.vendor.sku}.json
+
 on fs
     # Update touchpanel firmware in case we ship newer firmware in /odm
     write /proc/touchpanel/tp_fw_update 0
