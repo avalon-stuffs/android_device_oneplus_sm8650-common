@@ -10,4 +10,16 @@
 
     <!-- Preferred max refresh rate at keyguard, if supported by the display. -->
     <integer name="config_keyguardMaxRefreshRate">60</integer>
+
+    <!-- Doze: brightness from qti.sensor.lux_aod, which reports 0 (dark) or 1 (bright).
+         Once the panel is in AOD, oplus_ofp_backlight_filter() ignores normal backlight
+         updates and the panel uses its own presets (aod_light_mode_set, ~10 nit dark /
+         ~50 nit bright). These values only apply while the display is still ON during the
+         lockscreen-to-AOD animation, so match the ~10 nit / ~50 nit panel AOD output to
+         avoid a brightness dip or flash. Integer scale [1, 255];
+         DBV ~= 4094 * (value - 1) / 254 + 1. -->
+    <integer-array name="config_doze_brightness_sensor_to_brightness">
+        <item>15</item> <!-- 0: dark, DBV ~227 (~10 nit) -->
+        <item>35</item> <!-- 1: bright, DBV ~549 (~48 nit) -->
+    </integer-array>
 </resources>
