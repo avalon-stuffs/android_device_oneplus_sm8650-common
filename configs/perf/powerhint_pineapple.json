@@ -4,6 +4,7 @@
       "Name": "CPUSilverClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
       "Values": [
+        "1536000",
         "9999999"
       ],
       "ResetOnInit": true
@@ -14,6 +15,7 @@
       "Values": [
         "9999999",
         "1536000",
+        "1344000",
         "556800"
       ],
       "ResetOnInit": true
@@ -22,7 +24,9 @@
       "Name": "CPUGoldClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy2/scaling_max_freq",
       "Values": [
+        "1612800",
         "1843200",
+        "2188800",
         "9999999"
       ],
       "ResetOnInit": true
@@ -42,7 +46,9 @@
       "Name": "CPUTitaniumClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy5/scaling_max_freq",
       "Values": [
+        "1612800",
         "1843200",
+        "2188800",
         "9999999"
       ],
       "ResetOnInit": true
@@ -62,7 +68,9 @@
       "Name": "CPUPrimeClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_max_freq",
       "Values": [
+        "902400",
         "1593600",
+        "2188800",
         "9999999"
       ],
       "ResetOnInit": true
@@ -155,6 +163,7 @@
       "Path": "/sys/class/kgsl/kgsl-3d0/min_clock_mhz",
       "Values": [
         "629",
+        "500",
         "366",
         "231"
       ],
@@ -593,6 +602,96 @@
       "Node": "GPUMinFreq",
       "Duration": 0,
       "Value": "629"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2188800"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "CPUTitaniumClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2188800"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2188800"
+    },
+    {
+      "PowerHint": "Flipendo",
+      "Node": "CPUSilverClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1536000"
+    },
+    {
+      "PowerHint": "Flipendo",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1612800"
+    },
+    {
+      "PowerHint": "Flipendo",
+      "Node": "CPUTitaniumClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1612800"
+    },
+    {
+      "PowerHint": "Flipendo",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "902400"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUSilverClusterMinFreq",
+      "Duration": 0,
+      "Value": "1344000"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUGoldClusterMinFreq",
+      "Duration": 0,
+      "Value": "1843200"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUTitaniumClusterMinFreq",
+      "Duration": 0,
+      "Value": "1843200"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "GPUMinFreq",
+      "Duration": 0,
+      "Value": "500"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUBWMinFreq",
+      "Duration": 0,
+      "Value": "1555000"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "LLCCBWMinFreq",
+      "Duration": 0,
+      "Value": "600000"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "UclampTAMin",
+      "Duration": 0,
+      "Value": "35"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "UclampTALatency",
+      "Duration": 0,
+      "Value": "1"
     },
     {
       "PowerHint": "DISPLAY_IDLE",

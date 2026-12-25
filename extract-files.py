@@ -118,6 +118,8 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/init/android.hardware.bluetooth@1.1-service-qti.rc': blob_fixup()
         .regex_replace('capabilities BLOCK_SUSPEND NET_ADMIN\n', 'capabilities BLOCK_SUSPEND NET_ADMIN SYS_NICE\n')
         .regex_replace('\n    capabilities SYS_NICE\n', '\n'),
+    'vendor/etc/init/init_thermal-engine-v2.rc': blob_fixup()
+        .regex_replace(r'(service thermal-engine /vendor/bin/thermal-engine-v2)\n', r'\1 -c ${vendor.thermal-engine.config:-/vendor/etc/thermal-engine.conf}\n'),
     'vendor/etc/init/nicmd.rc': blob_fixup()
         .regex_replace(
             r'(service\s+vendor\.nicmd\s+/system/vendor/bin/nicmd\s*\n\s*class\s+main)',
