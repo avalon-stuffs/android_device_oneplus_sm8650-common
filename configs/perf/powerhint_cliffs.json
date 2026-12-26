@@ -258,6 +258,16 @@
       "ResetOnInit": true
     },
     {
+      "Name": "RapidCharging",
+      "Path": "vendor.powerhal.rapid_charging",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "ResetOnInit": true,
+      "Type": "Property"
+    },
+    {
       "Name": "SYSTEM_UI_ADPF_PROFILES",
       "Path": "<AdpfConfig>:SYSTEM_UI",
       "Values": [
@@ -641,6 +651,12 @@
     {
       "PowerHint": "PERFORMANCE",
       "Node": "SkinCpuPerformance",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "RAPID_CHARGING",
+      "Node": "RapidCharging",
       "Duration": 0,
       "Value": "1"
     },
