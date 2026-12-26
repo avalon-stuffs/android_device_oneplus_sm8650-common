@@ -271,6 +271,15 @@
       "Type": "Property"
     },
     {
+      "Name": "SkinCpuPerformance",
+      "Path": "/sys/module/skin_cpu/parameters/performance",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
       "Name": "SYSTEM_UI_ADPF_PROFILES",
       "Path": "<AdpfConfig>:SYSTEM_UI",
       "Values": [
@@ -690,6 +699,12 @@
     {
       "PowerHint": "PERFORMANCE",
       "Node": "UclampTALatency",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "SkinCpuPerformance",
       "Duration": 0,
       "Value": "1"
     },
